@@ -1,0 +1,18 @@
+# Real audit results contain tenant, user, mailbox and access information.
+Microsoft365-Audit-*/
+audit-output/
+output/
+reports/
+*.csv
+*.xlsx
+*.log
+*.jsonl
+*.transcript
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+# Local working material and unsanitized capture files.
+.private-input/
+raw-screenshots/
